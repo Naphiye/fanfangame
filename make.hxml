@@ -1,0 +1,6 @@
+-main Main
+-js game.js
+-lib pixijs
+-cp externs
+-cp src
+-debug
